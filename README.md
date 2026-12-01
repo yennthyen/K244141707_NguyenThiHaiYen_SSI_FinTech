@@ -13,14 +13,20 @@
 ## Chạy nhanh (Windows PowerShell)
 
 ```powershell
-git clone <đường-dẫn-repo> ssi-recorder
-cd ssi-recorder
+# Tải code về máy
+git clone https://github.com/yennthyen/K244141707_NguyenThiHaiYen_SSI_FinTech.git
+
+# Di chuyển vào thư mục vừa tải
+cd K244141707_NguyenThiHaiYen_SSI_FinTech
+
+# Tạo và kích hoạt môi trường ảo
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+
+# Cài thư viện và chạy
 pip install -r requirements.txt
 python -m streamlit run analysis/app.py
 ```
-
 Trình duyệt tự mở tại `http://localhost:8501`. Không cần tài khoản SSI, không cần file `.env` và không cần dữ liệu thô để chạy dashboard. Chi tiết và hướng dẫn cho macOS/Linux ở mục 3 và 4.
 
 ---
